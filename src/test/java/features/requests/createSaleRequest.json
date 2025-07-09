@@ -1,0 +1,6 @@
+{
+  "items": [
+    { "productId": "#(product1Id)", "quantity": 2 },
+    { "productId": "#(product2Id)", "quantity": 1 }
+  ]
+}
