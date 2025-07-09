@@ -1,0 +1,17 @@
+{
+  "items": [
+    {
+      "productId": "#(product1Id)",
+      "quantity": 2,
+      "unitPrice": 12.49,
+      "lineTotal": 24.98
+    },
+    {
+      "productId": "#(product2Id)",
+      "quantity": 1,
+      "unitPrice": 59.99,
+      "lineTotal": 59.99
+    }
+  ],
+  "grandTotal": 84.97
+}

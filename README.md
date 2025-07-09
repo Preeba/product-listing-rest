@@ -27,3 +27,4 @@ To start the app, run:
 |  POST  | /products | Create a new product. Expetcs a JSON body with name and price. Returns created product with generated id. |
 |  Post  |  /sales   | Creates a new sale object (not persisted), showing the total price of the sale.                           |
 
+

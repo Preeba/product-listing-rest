@@ -31,6 +31,19 @@ dependencies {
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testImplementation 'org.mockito:mockito-core:5.18.0'
     testImplementation 'org.assertj:assertj-core:3.27.3'
+
+    // Karate test dependency
+    testImplementation 'com.intuit.karate:karate-apache:0.9.6'
+    testImplementation group: 'com.intuit.karate', name: 'karate-junit5', version: '1.4.1'
+}
+
+sourceSets {
+    test {
+        resources {
+            srcDir file('src/test/java')
+            exclude '**/*.java'
+        }
+    }
 }
 
 test {
