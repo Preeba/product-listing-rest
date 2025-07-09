@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/backend-practical-preeba-srikannan.iml" filepath="$PROJECT_DIR$/backend-practical-preeba-srikannan.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/backend-practical-preeba-srikannan.main.iml" filepath="$PROJECT_DIR$/.idea/modules/backend-practical-preeba-srikannan.main.iml" />
     </modules>
   </component>
 </project>

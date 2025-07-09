@@ -19,12 +19,11 @@ To start the app, run:
     ./gradlew bootRun
 ```
 
-
 ## API Endpoints
 
-|   Method    |   Path    | Description                                                                                               |
-|:-----------:|:---------:|:----------------------------------------------------------------------------------------------------------|
-|     GET     | /products | List all products. Returns every product as an array of JSON objects.                                     |
-|    POST     | /products | Create a new product. Expetcs a JSON body with name and price. Returns created product with generated id. |
-| Mixing Bowl |    $20    |                                                                                                           |
+| Method |   Path    | Description                                                                                               |
+|:------:|:---------:|:----------------------------------------------------------------------------------------------------------|
+|  GET   | /products | List all products. Returns every product as an array of JSON objects.                                     |
+|  POST  | /products | Create a new product. Expetcs a JSON body with name and price. Returns created product with generated id. |
+|  Post  |  /sales   | Creates a new sale object (not persisted), showing the total price of the sale.                           |
 
