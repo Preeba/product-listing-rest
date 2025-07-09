@@ -13,6 +13,8 @@ import java.util.List;
 public class SaleResponse {
     private List<LineItemTotal> items;
     private BigDecimal grandTotal; // grand total
+    private BigDecimal discount; // Total discount --> needed?
+    private BigDecimal grandTotalAfterDiscount;
 
     @Data
     public static class LineItemTotal {
@@ -20,5 +22,7 @@ public class SaleResponse {
         private int quantity;
         private BigDecimal unitPrice;
         private BigDecimal lineTotal; // unit price * quantity
+        private BigDecimal discount; // proportional discount for this line item
+        private BigDecimal lineTotalAfterDiscount;
     }
 }

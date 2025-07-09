@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "productId": "#(product1Id)",
+      "quantity": 3,
+      "unitPrice": 12.49,
+      "lineTotal": 37.47,
+      "discount": 3.84,
+      "lineTotalAfterDiscount": 33.63
+    },
+    {
+      "productId": "#(product2Id)",
+      "quantity": 1,
+      "unitPrice": 59.99,
+      "lineTotal": 59.99,
+      "discount": 6.16,
+      "lineTotalAfterDiscount": 53.83
+    }
+  ],
+  "grandTotal": 97.46,
+  "discount": 10,
+  "grandTotalAfterDiscount": 87.46
+}

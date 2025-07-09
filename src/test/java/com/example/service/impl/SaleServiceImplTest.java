@@ -36,7 +36,7 @@ class SaleServiceImplTest {
         // Given
         SaleRequest.LineItem item1 = new SaleRequest.LineItem(1L, 2); // 2*10 = 20
         SaleRequest.LineItem item2 = new SaleRequest.LineItem(2L, 1); // 1 * 15 = 15
-        SaleRequest request = new SaleRequest(List.of(item1, item2));
+        SaleRequest request = new SaleRequest(List.of(item1, item2), BigDecimal.ZERO);
 
         Product product1 = new Product(1L, "Product1", new BigDecimal(10.00), Instant.now());
         Product product2 = new Product(2L, "Product2", new BigDecimal(15.00), Instant.now());
@@ -67,7 +67,7 @@ class SaleServiceImplTest {
     void testCreateSaleThrowsExceptionIfInvalidQuanityt() {
         // Given
         SaleRequest.LineItem item = new SaleRequest.LineItem(1L, 0); // 0 quantity, illegalArgumentExc
-        SaleRequest request = new SaleRequest(List.of(item));
+        SaleRequest request = new SaleRequest(List.of(item), BigDecimal.ZERO);
 
         Exception exception = assertThrows(IllegalArgumentException.class, () -> {
             saleService.createSale(request);
@@ -80,7 +80,7 @@ class SaleServiceImplTest {
     void testCreateSaleThrowsExceptionIfProductNotFound() {
         // Given
         SaleRequest.LineItem item = new SaleRequest.LineItem(100L, 1);
-        SaleRequest request = new SaleRequest(List.of(item));
+        SaleRequest request = new SaleRequest(List.of(item), BigDecimal.ZERO);
         Mockito.when(productRepository.findById(100L)).thenReturn(Optional.empty());
 
         Exception exception = assertThrows(EntityNotFoundException.class, () -> {

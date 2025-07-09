@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "productId": "#(product1Id)",
+      "quantity": 3
+    },
+    {
+      "productId":"#(product2Id)",
+      "quantity": 1
+    }
+  ],
+  "discount": 10
+}
